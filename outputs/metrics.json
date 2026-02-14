@@ -1,11 +1,11 @@
 {
-  "rmse_spread": 12.892095746390044,
-  "total_pnl_per_mwh": 6341.623604,
-  "sharpe_daily_252": 9.367196076487637,
-  "sharpe_daily_365": 11.273422223116993,
-  "max_drawdown_per_mwh": 246.82704900000044,
-  "hit_rate_daily": 0.8095238095238095,
-  "turnover_hourly": 0.10440835266821345,
-  "time_in_market": 0.36832946635730857,
-  "total_transaction_costs": 90.5
+  "rmse_spread": 13.96690122059213,
+  "total_pnl_per_mwh": 4496.39712,
+  "sharpe_daily_252": 5.675442902479079,
+  "sharpe_daily_365": 6.830396590441619,
+  "max_drawdown_per_mwh": 910.5196180000003,
+  "hit_rate_daily": 0.6515151515151515,
+  "turnover_hourly": 0.14194299011052938,
+  "time_in_market": 0.418848167539267,
+  "total_transaction_costs": 122.5
 }

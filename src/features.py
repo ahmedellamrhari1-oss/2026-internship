@@ -55,14 +55,14 @@ def add_spread_and_price_features(df: pd.DataFrame) -> pd.DataFrame:
     df[f"spread_lag{LAG_2}"] = df["spread"].shift(LAG_2)
 
     # Rolling mean of spread
-    df[f"spread_roll{ROLL_1}"] = df["spread"].shift(1).rolling(ROLL_1).mean()
-    df[f"spread_roll{ROLL_2}"] = df["spread"].shift(1).rolling(ROLL_2).mean()
+    df[f"spread_roll{ROLL_1}"] = df["spread"].shift(24).rolling(ROLL_1).mean()
+    df[f"spread_roll{ROLL_2}"] = df["spread"].shift(24).rolling(ROLL_2).mean()
 
     # Lagged spot price
     df[f"spot_lag{LAG_1}"] = df["spot_price"].shift(LAG_1)
 
     # Rolling mean of spot price
-    df[f"spot_roll{ROLL_1}"] = df["spot_price"].shift(1).rolling(ROLL_1).mean()
+    df[f"spot_roll{ROLL_1}"] = df["spot_price"].shift(24).rolling(ROLL_1).mean()
 
     return df
 
@@ -76,10 +76,10 @@ def add_temp_rolling_features(df: pd.DataFrame) -> pd.DataFrame:
     hours_7d = TEMP_ROLL_7D * 24
 
     df[f"temp_roll{TEMP_ROLL_3D}d"] = (
-        df["temp_c"].shift(1).rolling(hours_3d).mean()
+        df["temp_c"].shift(24).rolling(hours_3d).mean()
     )
     df[f"temp_roll{TEMP_ROLL_7D}d"] = (
-        df["temp_c"].shift(1).rolling(hours_7d).mean()
+        df["temp_c"].shift(24).rolling(hours_7d).mean()
     )
     return df
 
