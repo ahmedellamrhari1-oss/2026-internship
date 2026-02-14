@@ -1,15 +1,25 @@
 # Task 1 — Trading Strategy Report
 
-## Logistics
-- When can you start? ...
-- Do you need a US visa for a summer internship? ...
-- Interested in full-time after the internship? ...
-- Would you need visa sponsorship for full-time? ...
-- Expected compensation? ...
-- Anything else we should know? ...
-- Feedback on this assessment? ...
+When can you start?
+May 2, 2026.
 
----
+Do you need a US visa for a summer internship?
+Yes.
+
+Interested in full-time after the internship?
+Yes.
+
+Would you need visa sponsorship for full-time?
+Yes.
+
+Expected compensation?
+Open to market rate for similar quantitative/engineering internships; happy to discuss based on location and role scope.
+
+Anything else we should know?
+I’m currently a student based in France and can share any additional details on work authorization and timing as needed.
+
+Feedback on this assessment?
+Well-scoped for 3–4 hours and representative of real work. I also appreciated the rolling deadline and the explicit AI disclosure guidance.
 
 ## Executive Summary
 
